@@ -212,9 +212,53 @@
   ]
  },
  "ISI admissions": {
-  "fails": 3,
-  "ready": false,
-  "seen": []
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "af2c648f8a7d2290",
+   "b0ff05760a001ccb",
+   "db0a3e0a646440c8",
+   "88592809529f1cf2",
+   "4951c2c2bd4f70ae",
+   "8bff7b9560438e4e",
+   "0489eb90c1a315f5",
+   "25d63e550319d954",
+   "d85d77a26f69bd32",
+   "abdbcfa50b2a0628",
+   "1d022308d716a4ff",
+   "021c2e44179605d6",
+   "38f588fa0f4681aa",
+   "b07bdb71b1c70de7",
+   "f09d49c83ade45b7",
+   "7a685facd1a9ab8d",
+   "dee189a160c1460a",
+   "aeb4dc841b98f766",
+   "91c6d9ac7d3fee4d",
+   "480fc43494de1501",
+   "949833c65c57447d",
+   "c2d999affeecc505",
+   "83ecd5c4d1b3caa1",
+   "661f63652804db8c",
+   "fbe63ae11f54ee41",
+   "e03b3eee2e7cc406",
+   "0fd4d00fdcee1d42",
+   "fa6d054524f37f84",
+   "e6b249b82b517d60",
+   "4d9e746ece3cd70c",
+   "0239bd3273aba69c",
+   "a9a155bf93fade5e",
+   "8c10467f8b1bcbef",
+   "5535237899b5598c",
+   "e7bbbc0ced55833e",
+   "2e181e855305db10",
+   "829a2dd0c5e79d51",
+   "dd9db80ae925be3f",
+   "854205bc635974af",
+   "c7864b458f9aced6",
+   "372397012630ab96",
+   "4cf1cf1d4ea2049d",
+   "51515c42f1929093"
+  ]
  },
  "JNU admissions": {
   "fails": 0,
@@ -272,7 +316,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": []
  },
@@ -364,12 +408,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 3,
+  "fails": 4,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 3,
+  "fails": 4,
   "ready": false,
   "seen": []
  },
