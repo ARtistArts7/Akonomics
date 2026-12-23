@@ -10,5 +10,10 @@
  {"name": "Delhi University recruitment", "url": "https://www.du.ac.in/", "keywords": "econom|professor|faculty|ph\\.?\\s?d"},
  {"name": "IGIDR", "url": "http://www.igidr.ac.in/", "keywords": "ph\\.?\\s?d|admission|faculty|professor|recruit"},
  {"name": "Madras School of Economics", "url": "https://mse.ac.in/phd-admission/", "keywords": "ph\\.?\\s?d|admission|advertisement|result|shortlist"},
- {"name": "Centre for Development Studies", "url": "https://cds.edu/", "keywords": "ph\\.?\\s?d|admission|faculty|professor|recruit"}
+ {"name": "Centre for Development Studies", "url": "https://cds.edu/", "keywords": "ph\\.?\\s?d|admission|faculty|professor|recruit"},
+ {"name": "📰 News (unofficial): UPSC IES", "url": "https://news.google.com/rss/search?q=%22Indian+Economic+Service%22+OR+%22UPSC+IES%22+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen", "max": 15},
+ {"name": "📰 News (unofficial): RBI DEPR", "url": "https://news.google.com/rss/search?q=RBI+DEPR+OR+%22RBI+Grade+B%22+economics+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen", "max": 15},
+ {"name": "📰 News (unofficial): Economics faculty jobs", "url": "https://news.google.com/rss/search?q=economics+%22assistant+professor%22+OR+professor+recruitment+India+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen", "max": 8},
+ {"name": "📰 News (unofficial): Economics PhD admissions", "url": "https://news.google.com/rss/search?q=PhD+economics+admission+India+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen", "max": 15},
+ {"name": "📰 Job site (unofficial): FreeJobAlert", "url": "https://www.freejobalert.com/feed/", "keywords": "econom|\\bIES\\b|\\bDEPR\\b|RBI Grade ?B|assistant professor", "max": 15}
 ]
