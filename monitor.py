@@ -1,5 +1,5 @@
 """Check official exam pages and send new links to Telegram."""
-import datetime, hashlib, json, os, re, sys, time
+import datetime, hashlib, io, json, os, re, sys, time
 import urllib.parse, urllib.request
 from html.parser import HTMLParser
 
@@ -93,6 +93,63 @@ def send(text):
         raise RuntimeError(f"Telegram send failed: {getattr(e, 'code', type(e).__name__)}") from None
     time.sleep(1)
 
+MAX_FILE = 45_000_000  # Telegram bots can upload up to 50 MB
+MAX_FILES = 10  # per site in one run
+
+SUBJECT = re.compile(r"econom|\bIES\b|\bDEPR\b|अर्थशास्त्र", re.I)
+DATES = re.compile(r"last date|closing date|deadline|date of (the )?(exam|examination|interview|test)|"
+                   r"(exam|examination|interview) (date|will be held)|extended|admit card", re.I)
+
+def read_pdf(data):
+    """Short note on what the PDF says, using plain keyword matching."""
+    try:
+        import pypdf
+        pages = pypdf.PdfReader(io.BytesIO(data)).pages
+        text = "\n".join(p.extract_text() or "" for p in pages[:30])
+    except Exception:
+        return "⚠️ Could not read this file. Please open it."
+    lines = [" ".join(x.split()) for x in text.splitlines() if x.strip()]
+    if len(" ".join(lines)) < 50:
+        return "⚠️ Scanned or image file, no text to check. Please open it."
+    found = [x for x in lines if SUBJECT.search(x)]
+    note = "✅ Mentions Economics" if found else "➖ No Economics mention found"
+    if len(pages) > 30:
+        note += " (first 30 pages checked)"
+    dates = [x for x in lines if DATES.search(x)]
+    for label, group in (("Economics", found), ("Dates", dates)):
+        if group:
+            note += f"\n\n{label}:\n" + "\n".join("• " + x[:150] for x in list(dict.fromkeys(group))[:3])
+    return note
+
+def send_pdf(title, url):
+    """Download a PDF and upload it to Telegram. The link is already sent, so failure is only logged."""
+    try:
+        safe = urllib.parse.quote(url, safe=":/?&=%#+,;@()")
+        with urllib.request.urlopen(urllib.request.Request(safe, headers={"User-Agent": UA}), timeout=60) as r:
+            data = r.read(MAX_FILE + 1)
+        if len(data) > MAX_FILE or not data.startswith(b"%PDF"):
+            print(f"[skip file] not a PDF or too large: {url}")
+            return
+        name = urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1])
+        name = re.sub(r"[^\w.-]+", "_", name)[-80:] or "notice"
+        if not name.lower().endswith(".pdf"):
+            name += ".pdf"
+        mark = "----examalert" + hashlib.sha1(data).hexdigest()
+        body = b""
+        for field, value in (("chat_id", os.environ["TELEGRAM_CHAT_ID"]), ("caption", (title[:200] + "\n\n" + read_pdf(data))[:1000])):
+            body += f'--{mark}\r\nContent-Disposition: form-data; name="{field}"\r\n\r\n{value}\r\n'.encode()
+        body += (f'--{mark}\r\nContent-Disposition: form-data; name="document"; filename="{name}"\r\n'
+                 "Content-Type: application/pdf\r\n\r\n").encode() + data + f"\r\n--{mark}--\r\n".encode()
+        api = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
+        req = urllib.request.Request(f"{api}/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendDocument", body,
+                                     {"Content-Type": f"multipart/form-data; boundary={mark}"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            r.read()
+        time.sleep(1)
+    except Exception as e:
+        # Only the type and code: an error message could contain the bot token.
+        print(f"[skip file] {getattr(e, 'code', type(e).__name__)}: {url}")
+
 def chunks(header, lines, limit=3800):
     msg = header
     for line in lines:
@@ -142,6 +199,12 @@ def main(dry=False):
         if st["ready"] and new:
             for msg in chunks(f"🔔 {name}", [f"• {t}\n{u}" for t, u in new.values()]):
                 out(msg)
+            pdfs = [(t, u) for t, u in new.values() if urllib.parse.urlsplit(u).path.lower().endswith(".pdf")]
+            for t, u in pdfs[:MAX_FILES]:
+                if dry:
+                    print("would send file:", u)
+                else:
+                    send_pdf(t, u)
         # Reached only if sending worked, so a failed send is retried next run.
         st["seen"] = (st["seen"] + list(new))[-2000:]
         st["ready"] = True
