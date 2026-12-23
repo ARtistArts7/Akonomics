@@ -316,7 +316,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 2,
+  "fails": 3,
   "ready": true,
   "seen": []
  },
@@ -408,14 +408,82 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 5,
+  "fails": 6,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 5,
+  "fails": 6,
   "ready": false,
   "seen": []
  },
- "_heartbeat": "2026-12-23"
+ "_heartbeat": "2026-12-23",
+ "\ud83d\udcf0 Job site (unofficial): FreeJobAlert": {
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "125d7d77f108e8bb",
+   "a2c967fe9300b01f",
+   "6bbbc04133e57199",
+   "850a0b010ef74633",
+   "f1007a753a57def9"
+  ]
+ },
+ "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "d47cb18d7a31483a",
+   "6f716241c1d00fb2",
+   "0f6c3a9dc63de220",
+   "52372c41b9d1d0d9",
+   "a3de2f50aa930284",
+   "512015f354ef75d3",
+   "d2d70e75f464a186",
+   "847a82cdc333efde"
+  ]
+ },
+ "\ud83d\udcf0 News (unofficial): Economics faculty jobs": {
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "b04ed6816d5fe077",
+   "75ef4660ed1f410a",
+   "e2544d815b5c6c19",
+   "aa766188fb72719e",
+   "9eeb34034846d822",
+   "19ac9f093466edf2",
+   "8db90f51804a8d41",
+   "7f25bcf38a1fa59e",
+   "1674660e9dd14570",
+   "12390735810298d5",
+   "554e8a32c12b526a",
+   "e4660d1c34de5edc",
+   "f5cac721c1017d7a",
+   "e1f1a5eab170bbe0",
+   "94d0e41140a91a26",
+   "177b04ee0f5c90bd",
+   "4e9d6311cadbcd8a",
+   "77cc43e2328084ce",
+   "1dddf3f9fc7f3779"
+  ]
+ },
+ "\ud83d\udcf0 News (unofficial): RBI DEPR": {
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "5ec7e40b21ca13cc",
+   "50ed52fb78f44b58",
+   "aada9b377d92d3d0"
+  ]
+ },
+ "\ud83d\udcf0 News (unofficial): UPSC IES": {
+  "fails": 0,
+  "ready": true,
+  "seen": [
+   "04d98efa29ae8b82",
+   "9e2f721fe733d8e1",
+   "1c28cf0f84a9cd77"
+  ]
+ }
 }
