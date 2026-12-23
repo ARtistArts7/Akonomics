@@ -1,6 +1,6 @@
 {
  "CUET PG (NTA)": {
-  "fails": 1,
+  "fails": 2,
   "ready": false,
   "seen": []
  },
@@ -212,7 +212,7 @@
   ]
  },
  "ISI admissions": {
-  "fails": 1,
+  "fails": 2,
   "ready": false,
   "seen": []
  },
@@ -277,7 +277,7 @@
   "seen": []
  },
  "UGC NET (NTA)": {
-  "fails": 1,
+  "fails": 2,
   "ready": false,
   "seen": []
  },
@@ -364,12 +364,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 1,
+  "fails": 2,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 1,
+  "fails": 2,
   "ready": false,
   "seen": []
  }
