@@ -91,7 +91,7 @@
   ]
  },
  "Centre for Development Studies": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "27ac887aff6df86c",
@@ -299,7 +299,42 @@
    "6585703a299623d5",
    "55eb6074dd9b652f",
    "0c420169ba4d3a1f",
-   "79081bede00a7be4"
+   "79081bede00a7be4",
+   "9578b9b41d5efbc5",
+   "6918a30fbf5db0ab",
+   "15cc783ae5ad8b26",
+   "b43f3e994fbdc94a",
+   "21310a637e6b4822",
+   "c8fe15f11cd437e5",
+   "1b533fce562beff2",
+   "201e96685c80522a",
+   "4f5ff91e09beecfc",
+   "f132a4e289512ceb",
+   "b90bbee398fac29c",
+   "8eb6da96754fe9d8",
+   "8e88f47c8fca185d",
+   "706368aa85068e1a",
+   "4356413bd6906c82",
+   "4849e2f83524871c",
+   "ac54e82b800326a6",
+   "8e8167560d3ce7a2",
+   "423cfcbeb3912d24",
+   "32d0e5496930e10a",
+   "b49b39b2076815c1",
+   "3c19266c3d19ac10",
+   "1c8d8e69e7165182",
+   "2968064489276762",
+   "a04e48190f16ca2a",
+   "2aa857d10d8302b3",
+   "5feb5d5b963214a2",
+   "b120afe0805a0e84",
+   "a5bd49f9bb0850f6",
+   "e004be8547e4f9ea",
+   "db2f1f37fc9d0829",
+   "0cfb56e5ad2b046f",
+   "d8adc928f49413b8",
+   "4b7fbede91f7f462",
+   "4b9eca9d178d3630"
   ]
  },
  "Madras School of Economics": {
@@ -316,7 +351,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 3,
+  "fails": 4,
   "ready": true,
   "seen": []
  },
@@ -408,12 +443,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 6,
+  "fails": 7,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 6,
+  "fails": 7,
   "ready": false,
   "seen": []
  },
@@ -426,7 +461,8 @@
    "a2c967fe9300b01f",
    "6bbbc04133e57199",
    "850a0b010ef74633",
-   "f1007a753a57def9"
+   "f1007a753a57def9",
+   "e8d3a8c24eef56f8"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
@@ -465,7 +501,11 @@
    "177b04ee0f5c90bd",
    "4e9d6311cadbcd8a",
    "77cc43e2328084ce",
-   "1dddf3f9fc7f3779"
+   "1dddf3f9fc7f3779",
+   "3b4e53fdae891b98",
+   "1ef3700c9f17c480",
+   "878b8aeb7ef8413e",
+   "51200aab95b7ecfd"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
@@ -474,7 +514,8 @@
   "seen": [
    "5ec7e40b21ca13cc",
    "50ed52fb78f44b58",
-   "aada9b377d92d3d0"
+   "aada9b377d92d3d0",
+   "e0ec6b3e77e17cb0"
   ]
  },
  "\ud83d\udcf0 News (unofficial): UPSC IES": {
