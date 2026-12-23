@@ -1,6 +1,7 @@
 """Check official exam pages and send new links to Telegram."""
 import datetime, hashlib, io, json, os, re, sys, time
 import urllib.parse, urllib.request
+from xml.etree import ElementTree
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -45,7 +46,19 @@ class Links(HTMLParser):
         if self.cur:
             self.cur[2].append(data)
 
+def feed_items(xml, keywords=None):
+    """Reads an RSS news feed."""
+    items = {}
+    for item in ElementTree.fromstring(xml.encode()).iter("item"):
+        title = " ".join((item.findtext("title") or "").split())[:250]
+        url = (item.findtext("link") or "").strip()
+        if title and url and (not keywords or re.search(keywords, title, re.I)):
+            items[hashlib.sha1(title.lower().encode()).hexdigest()[:16]] = (title, url)
+    return items
+
 def extract(html, base, keywords=None):
+    if html.lstrip().startswith(("<?xml", "<rss")):
+        return feed_items(html, keywords)
     p = Links()
     p.feed(html)
     p.close()
@@ -70,7 +83,7 @@ def extract(html, base, keywords=None):
 
 def fetch(url):
     url = urllib.parse.quote(url, safe=":/?&=%#+,;@()")
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/rss+xml"})
     for attempt in (1, 2):
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -197,7 +210,10 @@ def main(dry=False):
         print(f"[ok] {name}: {len(items)} matching, {len(new)} new")
         status.append(f"✅ {name}: {len(items)} items")
         if st["ready"] and new:
-            for msg in chunks(f"🔔 {name}", [f"• {t}\n{u}" for t, u in new.values()]):
+            lines = [f"• {t}\n{u}" for t, u in new.values()]
+            if s.get("max") and len(lines) > s["max"]:
+                lines = lines[:s["max"]] + [f"({len(lines) - s['max']} more not shown)"]
+            for msg in chunks(f"🔔 {name}", lines):
                 out(msg)
             pdfs = [(t, u) for t, u in new.values() if urllib.parse.urlsplit(u).path.lower().endswith(".pdf")]
             for t, u in pdfs[:MAX_FILES]:
