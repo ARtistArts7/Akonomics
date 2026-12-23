@@ -1,0 +1,16 @@
+[
+ {"name": "UGC NET (NTA)", "url": "https://ugcnet.nta.nic.in/"},
+ {"name": "UGC NET (new NTA portal)", "url": "https://nta.gov.in/exams/ugc-net"},
+ {"name": "CUET PG (NTA)", "url": "https://exams.nta.nic.in/cuet-pg/"},
+ {"name": "CUET PG (new NTA portal)", "url": "https://nta.gov.in/exams/cuet-pg"},
+ {"name": "UPSC IES: what's new", "url": "https://www.upsc.gov.in/whats-new", "keywords": "economic service|\\bIES\\b"},
+ {"name": "UPSC IES: active exams", "url": "https://www.upsc.gov.in/examinations/active-exams", "keywords": "economic service|\\bIES\\b"},
+ {"name": "RBI vacancies (DEPR)", "url": "https://rbi.org.in/scripts/Vaccancies.aspx", "keywords": "DEPR|economic|research officer|grade\\W{0,3}B\\b"},
+ {"name": "ISI admissions", "url": "https://admission.isical.ac.in/", "keywords": "\\bQE\\b|quantitative econom|econom|JRF|ph\\.?\\s?d|admission notice|admission test"},
+ {"name": "JNU admissions", "url": "https://www.jnu.ac.in/admissions", "keywords": "ph\\.?\\s?d|econom|CESP|viva|entrance"},
+ {"name": "Delhi School of Economics", "url": "http://econdse.org/", "keywords": "ph\\.?\\s?d|admission|recruit|professor|faculty|vacanc"},
+ {"name": "Delhi University recruitment", "url": "https://www.du.ac.in/", "keywords": "econom|professor|faculty|ph\\.?\\s?d"},
+ {"name": "IGIDR", "url": "http://www.igidr.ac.in/", "keywords": "ph\\.?\\s?d|admission|faculty|professor|recruit"},
+ {"name": "Madras School of Economics", "url": "https://mse.ac.in/phd-admission/", "keywords": "ph\\.?\\s?d|admission|advertisement|result|shortlist"},
+ {"name": "Centre for Development Studies", "url": "https://cds.edu/", "keywords": "ph\\.?\\s?d|admission|faculty|professor|recruit"}
+]
