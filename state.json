@@ -316,7 +316,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 1,
+  "fails": 2,
   "ready": true,
   "seen": []
  },
@@ -408,12 +408,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 4,
+  "fails": 5,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 4,
+  "fails": 5,
   "ready": false,
   "seen": []
  },
