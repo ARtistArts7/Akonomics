@@ -5,7 +5,7 @@
   "seen": []
  },
  "CUET PG (new NTA portal)": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "e15727d325732575",
@@ -353,7 +353,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 8,
+  "fails": 9,
   "ready": true,
   "seen": []
  },
@@ -445,12 +445,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 11,
+  "fails": 12,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 11,
+  "fails": 12,
   "ready": false,
   "seen": []
  },
@@ -472,7 +472,8 @@
    "05b60653a2f67786",
    "f3a24fac16b9cabd",
    "5111536d6226bdd5",
-   "250fd873f84400bd"
+   "250fd873f84400bd",
+   "98b867cee83db273"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
@@ -489,7 +490,8 @@
    "847a82cdc333efde",
    "b7087dcfa7a931bb",
    "80fd951ceecb785a",
-   "6a95d923de48902e"
+   "6a95d923de48902e",
+   "6de8b60641163390"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics faculty jobs": {
