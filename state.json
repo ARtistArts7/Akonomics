@@ -5,7 +5,7 @@
   "seen": []
  },
  "CUET PG (new NTA portal)": {
-  "fails": 1,
+  "fails": 0,
   "ready": true,
   "seen": [
    "e15727d325732575",
@@ -91,7 +91,7 @@
   ]
  },
  "Centre for Development Studies": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "27ac887aff6df86c",
@@ -340,7 +340,7 @@
   ]
  },
  "Madras School of Economics": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "5d99b7c8934dfd70",
@@ -353,7 +353,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 9,
+  "fails": 10,
   "ready": true,
   "seen": []
  },
@@ -445,12 +445,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 12,
+  "fails": 13,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 12,
+  "fails": 13,
   "ready": false,
   "seen": []
  },
@@ -524,7 +524,10 @@
    "823f657f1a8164a0",
    "4ce2d642be4ddd3b",
    "4d739cd1e71050ea",
-   "99de90d42bfd2421"
+   "99de90d42bfd2421",
+   "1ff2d1f0223f1a1e",
+   "7d72ea460c6fc27e",
+   "859295dfd2a82a5f"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
