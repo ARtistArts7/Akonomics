@@ -91,7 +91,7 @@
   ]
  },
  "Centre for Development Studies": {
-  "fails": 1,
+  "fails": 0,
   "ready": true,
   "seen": [
    "27ac887aff6df86c",
@@ -340,7 +340,7 @@
   ]
  },
  "Madras School of Economics": {
-  "fails": 1,
+  "fails": 0,
   "ready": true,
   "seen": [
    "5d99b7c8934dfd70",
@@ -353,7 +353,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 10,
+  "fails": 11,
   "ready": true,
   "seen": []
  },
@@ -445,12 +445,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 13,
+  "fails": 14,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 13,
+  "fails": 14,
   "ready": false,
   "seen": []
  },
@@ -473,7 +473,10 @@
    "f3a24fac16b9cabd",
    "5111536d6226bdd5",
    "250fd873f84400bd",
-   "98b867cee83db273"
+   "98b867cee83db273",
+   "d2992c419bf28152",
+   "34b443f30fe2a661",
+   "7f5bbf8a45419664"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
