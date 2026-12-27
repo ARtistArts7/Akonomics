@@ -91,7 +91,7 @@
   ]
  },
  "Centre for Development Studies": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "27ac887aff6df86c",
@@ -341,7 +341,7 @@
   ]
  },
  "Madras School of Economics": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "5d99b7c8934dfd70",
@@ -354,7 +354,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 15,
+  "fails": 16,
   "ready": true,
   "seen": []
  },
@@ -446,12 +446,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 18,
+  "fails": 19,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 18,
+  "fails": 19,
   "ready": false,
   "seen": []
  },
@@ -569,7 +569,12 @@
    "658cd56af9eed53d",
    "eb82c3b7f45adc47",
    "8b66c1b3d154de2b",
-   "a77b1f858206d7c5"
+   "a77b1f858206d7c5",
+   "1c5d36083c12ce9d",
+   "63fe222eeb1ba0f1",
+   "9c5373fd4bf6b366",
+   "dbc6729ed315adeb",
+   "bdd7a64bd5d0c888"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
@@ -592,7 +597,8 @@
    "9e2f721fe733d8e1",
    "1c28cf0f84a9cd77",
    "28164d7bda99bfd9",
-   "f7a5d4599c6244ca"
+   "f7a5d4599c6244ca",
+   "205e68ee66c13c4d"
   ]
  }
 }
