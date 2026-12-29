@@ -354,7 +354,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 18,
+  "fails": 19,
   "ready": true,
   "seen": []
  },
@@ -446,12 +446,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 21,
+  "fails": 22,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 21,
+  "fails": 22,
   "ready": false,
   "seen": []
  },
@@ -493,7 +493,9 @@
    "169349337679a75f",
    "07d70a38d2973bbc",
    "ca9721c7332ab7e0",
-   "4bf16bd9458185cb"
+   "4bf16bd9458185cb",
+   "dda33bf46a1ea806",
+   "bee0845635bcf5b7"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
@@ -516,7 +518,9 @@
    "e93771cd5f225f64",
    "bef538211605662e",
    "00b931a987537da2",
-   "a9faa04142f7992a"
+   "a9faa04142f7992a",
+   "ed5ed5ca402b1c81",
+   "4b6f336ddd45175f"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics faculty jobs": {
@@ -586,7 +590,9 @@
    "c22b1ffb3401e67a",
    "cac7cc896694de4d",
    "a2759e6349815adb",
-   "601102dd1b16323f"
+   "601102dd1b16323f",
+   "0012f59e113359f6",
+   "96e1fb7bac4413a0"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
@@ -599,7 +605,8 @@
    "e0ec6b3e77e17cb0",
    "a5c1fc01c6cb19b0",
    "2df2817a5af722a9",
-   "5271736c96995909"
+   "5271736c96995909",
+   "21a6912ab2a3500a"
   ]
  },
  "\ud83d\udcf0 News (unofficial): UPSC IES": {
