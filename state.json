@@ -91,7 +91,7 @@
   ]
  },
  "Centre for Development Studies": {
-  "fails": 0,
+  "fails": 1,
   "ready": true,
   "seen": [
    "27ac887aff6df86c",
@@ -213,7 +213,8 @@
    "d90bcff583eb4da3",
    "e3e516183cfb620c",
    "13732ca2ab47cc17",
-   "b0015a987bb8105c"
+   "b0015a987bb8105c",
+   "b93a3cd539885ffd"
   ]
  },
  "ISI admissions": {
@@ -357,7 +358,7 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 22,
+  "fails": 23,
   "ready": true,
   "seen": []
  },
@@ -450,12 +451,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 25,
+  "fails": 26,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 25,
+  "fails": 26,
   "ready": false,
   "seen": []
  },
@@ -502,7 +503,9 @@
    "bee0845635bcf5b7",
    "9c2297566dab1d66",
    "bcd5d18987a81309",
-   "80a6b4886a333e14"
+   "80a6b4886a333e14",
+   "119dac63ffd40b9d",
+   "19ee922b4bff9aec"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
@@ -609,7 +612,9 @@
    "6efff70078e20937",
    "2d4a2cee37b40a9d",
    "d947f670e80c924b",
-   "8c4b9c8393a4b01e"
+   "8c4b9c8393a4b01e",
+   "d7a15234c202c4d9",
+   "1cd4e1a29af423e1"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
