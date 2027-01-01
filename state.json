@@ -136,7 +136,7 @@
   ]
  },
  "Delhi University recruitment": {
-  "fails": 1,
+  "fails": 0,
   "ready": true,
   "seen": [
    "e00d68eefbb78aa2",
@@ -358,9 +358,11 @@
   ]
  },
  "RBI vacancies (DEPR)": {
-  "fails": 24,
+  "fails": 0,
   "ready": true,
-  "seen": []
+  "seen": [
+   "c9bc2033d8744d5c"
+  ]
  },
  "UGC NET (NTA)": {
   "fails": 3,
@@ -451,12 +453,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 27,
+  "fails": 28,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 27,
+  "fails": 28,
   "ready": false,
   "seen": []
  },
@@ -506,7 +508,10 @@
    "80a6b4886a333e14",
    "119dac63ffd40b9d",
    "19ee922b4bff9aec",
-   "5dc1acef1b0cc803"
+   "5dc1acef1b0cc803",
+   "4fb17fbb0b7c8d01",
+   "800d0cdeb5758844",
+   "44cf97745e5f3dbd"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
