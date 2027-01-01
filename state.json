@@ -132,7 +132,11 @@
    "07502a842e99b19e",
    "904adda9d7b25b6a",
    "6fa779600877f332",
-   "322371caf5bbecb5"
+   "322371caf5bbecb5",
+   "4cc50065f95aa8d6",
+   "526dd7bdab277831",
+   "a973127bf27f67bd",
+   "c20d1edf9465dee4"
   ]
  },
  "Delhi University recruitment": {
@@ -453,12 +457,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 28,
+  "fails": 29,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 28,
+  "fails": 29,
   "ready": false,
   "seen": []
  },
@@ -511,7 +515,10 @@
    "5dc1acef1b0cc803",
    "4fb17fbb0b7c8d01",
    "800d0cdeb5758844",
-   "44cf97745e5f3dbd"
+   "44cf97745e5f3dbd",
+   "21bca83b3fec1e75",
+   "7f5fd71098a71aa4",
+   "661da94d120ddccd"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics PhD admissions": {
@@ -539,7 +546,8 @@
    "4b6f336ddd45175f",
    "5438a508ba1d79f8",
    "dfb1497bb9c60dcd",
-   "a950ffd72d2680dc"
+   "a950ffd72d2680dc",
+   "a19c2ec2592ffc0e"
   ]
  },
  "\ud83d\udcf0 News (unofficial): Economics faculty jobs": {
@@ -631,7 +639,14 @@
    "fa99b5d7a18ba133",
    "d8550e1e1c4b20c1",
    "89f618288bec2444",
-   "8167a246cfc5f947"
+   "8167a246cfc5f947",
+   "235272e9a0dbaf21",
+   "d94d864f249c95fc",
+   "7e3024b37be76aaa",
+   "652c62f93f258de1",
+   "d0a8549c5d1bcf60",
+   "fdda39a746ae4d77",
+   "b299cbc516ea23cb"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
@@ -660,7 +675,8 @@
    "f7a5d4599c6244ca",
    "205e68ee66c13c4d",
    "26b65dc65720a057",
-   "c22b1ffb3401e67a"
+   "c22b1ffb3401e67a",
+   "0e0f8da08e629d63"
   ]
  }
 }
