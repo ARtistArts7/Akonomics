@@ -457,12 +457,12 @@
   ]
  },
  "UPSC IES: active exams": {
-  "fails": 29,
+  "fails": 30,
   "ready": false,
   "seen": []
  },
  "UPSC IES: what's new": {
-  "fails": 29,
+  "fails": 30,
   "ready": false,
   "seen": []
  },
@@ -646,7 +646,8 @@
    "652c62f93f258de1",
    "d0a8549c5d1bcf60",
    "fdda39a746ae4d77",
-   "b299cbc516ea23cb"
+   "b299cbc516ea23cb",
+   "20387b017c71e2d2"
   ]
  },
  "\ud83d\udcf0 News (unofficial): RBI DEPR": {
@@ -661,7 +662,9 @@
    "2df2817a5af722a9",
    "5271736c96995909",
    "21a6912ab2a3500a",
-   "a9465dd381681b3e"
+   "a9465dd381681b3e",
+   "ee65fb43c4fbb4a3",
+   "3d63556b07804f15"
   ]
  },
  "\ud83d\udcf0 News (unofficial): UPSC IES": {
